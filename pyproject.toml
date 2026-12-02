@@ -1,6 +1,6 @@
 [project]
 name = "netlane"
-version = "0.1.0"
+version = "0.1.1"
 description = "Intercept mobile app traffic via WireGuard and forward it to tools such as Burp Suite"
 readme = "README.md"
 authors = [
